@@ -37,7 +37,7 @@ jobs:
     - name: Setup .NET
       uses: actions/setup-dotnet@v6
       with:
-        dotnet-version: 10.0.x
+        dotnet-version: 11.0.x
 
     - name: Restore
       run: dotnet restore
@@ -96,7 +96,7 @@ jobs:
       env:
         DOTNET_INSTALL_DIR: ${{ runner.temp }}/dotnet
       with:
-        dotnet-version: 10.0.x
+        dotnet-version: 11.0.x
 
     - name: Build unit tests
       run: dotnet build Serilog.Sinks.PostgreSql.Tests/Serilog.Sinks.PostgreSql.Tests.csproj --configuration Debug
@@ -105,7 +105,7 @@ jobs:
     # directly (Microsoft.Testing.Extensions.CodeCoverage). On Linux it has no .exe extension.
     - name: Run unit tests with coverage
       run: >-
-        ./Serilog.Sinks.PostgreSql.Tests/bin/Debug/net10.0/Serilog.Sinks.PostgreSql.Tests
+        ./Serilog.Sinks.PostgreSql.Tests/bin/Debug/net11.0/Serilog.Sinks.PostgreSql.Tests
         --coverage
         --coverage-settings ${{ github.workspace }}/coverage.config
         --coverage-output-format cobertura
@@ -118,7 +118,7 @@ jobs:
       uses: codacy/codacy-coverage-reporter-action@v1
       with:
         project-token: ${{ secrets.CODACY_PROJECT_TOKEN }}
-        coverage-reports: Serilog.Sinks.PostgreSql.Tests/bin/Debug/net10.0/TestResults/coverage.cobertura.xml
+        coverage-reports: Serilog.Sinks.PostgreSql.Tests/bin/Debug/net11.0/TestResults/coverage.cobertura.xml
 
     - name: Upload coverage artifact
       if: always()
@@ -126,7 +126,7 @@ jobs:
       uses: actions/upload-artifact@v7
       with:
         name: coverage
-        path: Serilog.Sinks.PostgreSql.Tests/bin/Debug/net10.0/TestResults/coverage.cobertura.xml
+        path: Serilog.Sinks.PostgreSql.Tests/bin/Debug/net11.0/TestResults/coverage.cobertura.xml
         retention-days: 7
 
   publish:
@@ -145,7 +145,7 @@ jobs:
     - name: Setup .NET
       uses: actions/setup-dotnet@v6
       with:
-        dotnet-version: 10.0.x
+        dotnet-version: 11.0.x
 
     - name: Login to NuGet
       id: login
