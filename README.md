@@ -1,12 +1,20 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-[![Codacy Badge](https://app.codacy.com/project/badge/grade/serilog-sinks-postgresql)](https://app.codacy.com/gh/panoramicdata/serilog-sinks-postgresql/dashboard)
+[![Codacy Badge](https://app.codacy.com/project/badge/Grade/5b6666cc22854d3688c3f9962951ece0)](https://app.codacy.com/gh/panoramicdata/serilog-sinks-postgresql/dashboard)
 
 # Serilog.Sinks.PostgreSql
+
+> **Need help with APIs or .NET?** Panoramic Data are experts in APIs and .NET, and we can help with your development. [Contact us](https://www.panoramicdata.com/contact-us) or see our [software services](https://www.panoramicdata.com/services/software).
+
+Supports .NET 11.0.
+
+
+Supports .NET 11.0.
+
 A [Serilog](https://github.com/serilog/serilog) sink that writes to PostgreSQL
 
 **Package** - [Serilog.Sinks.PostgreSql](https://www.nuget.org/packages/Serilog.Sinks.PostgreSql.PanoramicData/)
-| **Platforms** - .NET 10.0
+| **Platforms** - .NET 11.0
 
 ## Code
 
